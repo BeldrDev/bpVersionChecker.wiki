@@ -1,5 +1,3 @@
-### Get started with bpVersionChecker
-
 Download the latest release from the repository and add it to your project.
 
 Open the file and change the config to your needs.
@@ -16,7 +14,7 @@ You need to specify a local app version. You can manually change the value in th
 We now have one more thing to do.
 To start checking. place `bpVersionChecker.check()` somewhere in your code (preferably in your initialization) and let it do its job! Make sure to add the script to your html file!
 
-You will receive the states in the browser console, but to make use of them (e.g. display a message on screen if a update is available) you need to process the return values of this library. Read how to do that here.
+You will receive the states in the browser console, but to make use of them (e.g. display a message on screen if a update is available) you need to process the return values of this library. Read how to do that [here](https://github.com/BeldrDev/bpVersionChecker/wiki/Return-values-&-handeling-states).
 
 
 
